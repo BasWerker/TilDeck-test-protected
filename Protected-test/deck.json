@@ -1,3 +1,11 @@
 {
-  "slides": []
+  "slides": [
+    {
+      "id": "s26e00847",
+      "layout": "title",
+      "content": {
+        "title": "Test-protected"
+      }
+    }
+  ]
 }
